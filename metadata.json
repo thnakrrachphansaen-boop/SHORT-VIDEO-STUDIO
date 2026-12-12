@@ -1,0 +1,6 @@
+{
+  "name": "SHORT VIDEO STUDIO 360",
+  "description": "AI Video Creation & Professional Mobile Editor",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

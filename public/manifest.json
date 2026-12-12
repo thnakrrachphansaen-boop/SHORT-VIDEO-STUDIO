@@ -1,0 +1,21 @@
+{
+  "name": "SHORT VIDEO STUDIO 360",
+  "short_name": "SVS 360",
+  "description": "AI Video Creation & Professional Mobile Editor",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#7c3aed",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=192&auto=format&fit=crop&q=80",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=512&auto=format&fit=crop&q=80",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
